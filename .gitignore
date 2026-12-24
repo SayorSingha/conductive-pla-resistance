@@ -1,0 +1,8 @@
+.DS_Store
+.vscode/
+.idea/
+*~
+*.bak
+__pycache__/
+.venv/
+*.asv
